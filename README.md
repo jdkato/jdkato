@@ -22,12 +22,12 @@ I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter
 #### Latest stories
 
 <!-- essays:start -->
-<a href="https://jdkato.io/stories/arxiv-ai-tells"><img src="https://jdkato.io/og/arxiv-ai-tells.png" alt="AI Tells: the words that left" width="100%"></a>
+<a href="https://jdkato.io/stories/speeding"><img src="https://jdkato.io/og/speeding.png" alt="Need for speed: the mathematics of speeding" width="100%"></a>
 
+- [Need for speed: the mathematics of speeding](https://jdkato.io/stories/speeding) <sub>Nov 2026</sub>
 - [AI Tells: the words that left](https://jdkato.io/stories/arxiv-ai-tells) <sub>Nov 2026</sub>
 - [Did the Plain Writing Act work?](https://jdkato.io/stories/plain-writing-act) <sub>Nov 2026</sub>
 - [The hedge words of science](https://jdkato.io/stories/arxiv-hedging) <sub>Aug 2026</sub>
-- [AI Tells: the burden of LLMs](https://jdkato.io/stories/github-ai-tells) <sub>Aug 2026</sub>
 <!-- essays:end -->
 
 </td><td valign="top" width="45%">
