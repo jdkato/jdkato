@@ -19,7 +19,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 OUT = os.path.join(ROOT, "assets")
 README = os.path.join(ROOT, "README.md")
 FEED = "https://jdkato.io/rss.xml"
-REPOS = ["vale-cli/vale", "vale-cli/vale-ls", "vale-cli/packages", "vale-cli/vale-action", "vale-cli/Markdown", "jdkato/prose"]
+REPOS = ["vale-cli/vale", "vale-cli/vale-ls", "vale-cli/packages", "vale-cli/vale-action", "jdkato/prose"]
 
 
 def get(url, headers=None, data=None):
