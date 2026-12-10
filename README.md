@@ -15,7 +15,7 @@
   </samp>
 </p>
 
-I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter that treats prose like code, is used by more than 390 companies and organizations. [prose](https://github.com/jdkato/prose), an NLP library for Go, is built into Hugo. I also write [data stories](https://jdkato.io/stories) about language, law, and sports.
+I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter that treats prose like code, is used by more than 1,000 organizations, and its [Markdown package](https://github.com/vale-cli/Markdown) now checks the markup too, with the rules of `markdownlint` and `rumdl`. [prose](https://github.com/jdkato/prose), an NLP library for Go, is built into Hugo. I also write [data stories](https://jdkato.io/stories) about language, law, and sports.
 
 <table><tr><td valign="top" width="55%">
 
