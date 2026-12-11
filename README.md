@@ -22,12 +22,12 @@ I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter
 #### Latest stories
 
 <!-- essays:start -->
-<a href="https://jdkato.io/stories/speeding"><img src="https://jdkato.io/og/speeding.png" alt="Need for speed: the mathematics of speeding" width="100%"></a>
+<a href="https://jdkato.io/stories/maxxing"><img src="https://jdkato.io/og/maxxing.png" alt="Maxxing and mogging: how two forum words got loose" width="100%"></a>
 
+- [Maxxing and mogging: how two forum words got loose](https://jdkato.io/stories/maxxing) <sub>Dec 2026</sub>
 - [Need for speed: the mathematics of speeding](https://jdkato.io/stories/speeding) <sub>Nov 2026</sub>
 - [AI Tells: the words that left](https://jdkato.io/stories/arxiv-ai-tells) <sub>Nov 2026</sub>
 - [Did the Plain Writing Act work?](https://jdkato.io/stories/plain-writing-act) <sub>Nov 2026</sub>
-- [The hedge words of science](https://jdkato.io/stories/arxiv-hedging) <sub>Aug 2026</sub>
 <!-- essays:end -->
 
 </td><td valign="top" width="45%">
@@ -35,7 +35,7 @@ I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter
 #### Releases
 
 <!-- releases:start -->
-- [vale](https://github.com/vale-cli/vale) [v3.30.0](https://github.com/vale-cli/vale/releases/tag/v3.30.0) <sub>Dec 5, 2026</sub>
+- [vale](https://github.com/vale-cli/vale) [v3.31.0](https://github.com/vale-cli/vale/releases/tag/v3.31.0) <sub>Dec 11, 2026</sub>
 - [prose](https://github.com/jdkato/prose) [v3.3.2](https://github.com/jdkato/prose/releases/tag/v3.3.2) <sub>Nov 20, 2026</sub>
 - [vale-ls](https://github.com/vale-cli/vale-ls) [v0.6.0](https://github.com/vale-cli/vale-ls/releases/tag/v0.6.0) <sub>Oct 1, 2026</sub>
 - [packages](https://github.com/vale-cli/packages) [v0.5.0](https://github.com/vale-cli/packages/releases/tag/v0.5.0) <sub>Sep 28, 2026</sub>
