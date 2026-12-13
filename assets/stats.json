@@ -1,8 +1,8 @@
 {
-  "docker_pulls": 2684190,
-  "downloads": 20631219,
-  "gh_downloads": 17947029,
+  "docker_pulls": 2705146,
+  "downloads": 20737974,
+  "gh_downloads": 18032828,
   "releases": 212,
-  "updated": "2026-12-12",
-  "vale_stars": 6513
+  "updated": "2026-12-13",
+  "vale_stars": 6515
 }
