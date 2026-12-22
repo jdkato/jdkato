@@ -22,12 +22,12 @@ I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter
 #### Latest stories
 
 <!-- essays:start -->
-<a href="https://jdkato.io/stories/maxxing"><img src="https://jdkato.io/og/maxxing.png" alt="Maxxing and mogging: how two forum words got loose" width="100%"></a>
+<a href="https://jdkato.io/stories/nba-top-75"><img src="https://jdkato.io/og/nba-top-75.png" alt="Who belongs on the NBA&#x27;s top 75?" width="100%"></a>
 
-- [Maxxing and mogging: how two forum words got loose](https://jdkato.io/stories/maxxing) <sub>Dec 2026</sub>
-- [Need for speed: the mathematics of speeding](https://jdkato.io/stories/speeding) <sub>Nov 2026</sub>
-- [AI Tells: the words that left](https://jdkato.io/stories/arxiv-ai-tells) <sub>Nov 2026</sub>
-- [Did the Plain Writing Act work?](https://jdkato.io/stories/plain-writing-act) <sub>Nov 2026</sub>
+- [Who belongs on the NBA's top 75?](https://jdkato.io/stories/nba-top-75) <sub>Dec 2026</sub>
+- [Who's the best scorer in NBA history?](https://jdkato.io/stories/best-scorer-nba-history) <sub>Dec 2026</sub>
+- [Who's the best rebounder in NBA history?](https://jdkato.io/stories/best-rebounder-nba-history) <sub>Dec 2026</sub>
+- [Who's really the NBA's all-time shot blocker?](https://jdkato.io/stories/nba-all-time-blocks) <sub>Dec 2026</sub>
 <!-- essays:end -->
 
 </td><td valign="top" width="45%">
