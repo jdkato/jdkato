@@ -35,10 +35,10 @@ I build software for writing. [Vale](https://github.com/vale-cli/vale), a linter
 #### Releases
 
 <!-- releases:start -->
-- [vale](https://github.com/vale-cli/vale) [v3.32.0](https://github.com/vale-cli/vale/releases/tag/v3.32.0) <sub>Dec 15, 2026</sub>
+- [vale](https://github.com/vale-cli/vale) [v3.33.1](https://github.com/vale-cli/vale/releases/tag/v3.33.1) <sub>Dec 22, 2026</sub>
+- [vale-ls](https://github.com/vale-cli/vale-ls) [v0.6.2](https://github.com/vale-cli/vale-ls/releases/tag/v0.6.2) <sub>Dec 22, 2026</sub>
 - [vale-action](https://github.com/vale-cli/vale-action) [v3.0.1](https://github.com/vale-cli/vale-action/releases/tag/v3.0.1) <sub>Dec 12, 2026</sub>
 - [prose](https://github.com/jdkato/prose) [v3.3.2](https://github.com/jdkato/prose/releases/tag/v3.3.2) <sub>Nov 20, 2026</sub>
-- [vale-ls](https://github.com/vale-cli/vale-ls) [v0.6.0](https://github.com/vale-cli/vale-ls/releases/tag/v0.6.0) <sub>Oct 1, 2026</sub>
 <!-- releases:end -->
 
 #### Recognition
